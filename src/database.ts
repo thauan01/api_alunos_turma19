@@ -11,7 +11,7 @@ dotenv.config({ path: path.resolve(process.cwd(), ".env") });
 console.log("Banco:", process.env.DB_NAME);
 console.log("Usuário:", process.env.DB_USER);
 console.log("Senha:", process.env.DB_PASS);
-
+//Thauan
 
 // Corrige __dirname para ambientes ESM
 const __filename = fileURLToPath(import.meta.url);
