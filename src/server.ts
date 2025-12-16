@@ -13,3 +13,6 @@ AppDataSource.initialize()
     })
 
     .catch((err) => console.error('Erro ao conectar ao banco de dados:', err));
+
+
+    /* mdkjlnmfsl  - teste 
